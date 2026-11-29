@@ -1,0 +1,18 @@
+../tb/tb_i2c_master.vhd:98:17:@1666660ps:(report note): PASS: after reset the bus is idle (busy = 0)
+../tb/tb_i2c_master.vhd:98:17:@1666660ps:(report note): PASS: after reset SCL = SDA = 1
+../tb/tb_i2c_master.vhd:124:9:@1666660ps:(report note): --- Test 1: write 0xA5 to address 0x3C ---
+../tb/tb_i2c_master.vhd:98:17:@201374194500fs:(report note): PASS: slave received address 0x3C with the WRITE flag
+../tb/tb_i2c_master.vhd:98:17:@201374194500fs:(report note): PASS: slave received byte 0xA5
+../tb/tb_i2c_master.vhd:98:17:@201374194500fs:(report note): PASS: ACK received, ack_error = 0
+../tb/tb_i2c_master.vhd:131:9:@201374194500fs:(report note): --- Test 2: read from address 0x3C ---
+../tb/tb_i2c_master.vhd:98:17:@401373394500fs:(report note): PASS: slave received address 0x3C with the READ flag
+../tb/tb_i2c_master.vhd:98:17:@401373394500fs:(report note): PASS: master read byte 0x5A
+../tb/tb_i2c_master.vhd:98:17:@401373394500fs:(report note): PASS: ACK received, ack_error = 0
+../tb/tb_i2c_master.vhd:138:9:@401373394500fs:(report note): --- Test 3: address 0x11, no such device ---
+../tb/tb_i2c_master.vhd:98:17:@511372954500fs:(report note): PASS: missing ACK -> ack_error = 1
+../tb/tb_i2c_master.vhd:98:17:@511372954500fs:(report note): PASS: master finished the transaction with STOP
+../tb/tb_i2c_master.vhd:144:9:@511372954500fs:(report note): --- Test 4: write to 0x3C again after the error ---
+../tb/tb_i2c_master.vhd:98:17:@711372154500fs:(report note): PASS: slave received byte 0x0F
+../tb/tb_i2c_master.vhd:98:17:@711372154500fs:(report note): PASS: error flag was cleared
+../tb/tb_i2c_master.vhd:151:13:@713038814500fs:(report note): === ALL TESTS PASSED ===
+simulation stopped @713038814500fs
