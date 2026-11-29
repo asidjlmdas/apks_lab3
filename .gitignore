@@ -1,0 +1,5 @@
+sim/work-obj08.cf
+sim/*.vcd
+sim/*.ghw
+syn/*.json
+*.cf
